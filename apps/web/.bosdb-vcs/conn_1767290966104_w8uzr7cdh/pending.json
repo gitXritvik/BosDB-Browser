@@ -1,0 +1,14 @@
+{
+  "changes": [
+    {
+      "type": "SCHEMA",
+      "operation": "CREATE",
+      "target": "students",
+      "tableName": "students",
+      "description": "Create table students",
+      "query": "CREATE TABLE students (\r\n    id SERIAL PRIMARY KEY,\r\n    name VARCHAR(100) NOT NULL,\r\n    age INT,\r\n    email VARCHAR(150) UNIQUE,\r\n    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP\r\n);\r\n \r\n \r\nINSERT INTO students (name, age, email)\r\nVALUES\r\n    ('Amit Kumar', 22, 'amit@gmail.com'),\r\n    ('Priya Singh', 21, 'priya@gmail.com'),\r\n    ('Neha Verma', 23, 'neha@gmail.com');\r\n \r\n    select * from students",
+      "timestamp": "2026-01-01T18:19:17.718Z",
+      "id": "change-1767291557718-wkao0edob"
+    }
+  ]
+}

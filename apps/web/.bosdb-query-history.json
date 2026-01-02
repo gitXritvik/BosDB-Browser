@@ -1,0 +1,102 @@
+[
+  {
+    "connectionId": "conn_1767290966104_w8uzr7cdh",
+    "connectionName": "My Postgres Database",
+    "query": "CREATE TABLE students (\r\n    id SERIAL PRIMARY KEY,\r\n    name VARCHAR(100) NOT NULL,\r\n    age INT,\r\n    email VARCHAR(150) UNIQUE,\r\n    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP\r\n);\r\n \r\n \r\nINSERT INTO students (name, age, email)\r\nVALUES\r\n    ('Amit Kumar', 22, 'amit@gmail.com'),\r\n    ('Priya Singh', 21, 'priya@gmail.com'),\r\n    ('Neha Verma', 23, 'neha@gmail.com');\r\n \r\n    select * from students",
+    "executedAt": "2026-01-01T18:19:17.601Z",
+    "executionTime": 294,
+    "rowCount": 0,
+    "success": true,
+    "id": "history_1767291557602_gy5rtqekc"
+  },
+  {
+    "connectionId": "conn_1767291768745_xpwct3mjm",
+    "connectionName": "My Postgres Database",
+    "query": "CREATE TABLE students (\r\n    id SERIAL PRIMARY KEY,\r\n    name VARCHAR(100) NOT NULL,\r\n    age INT,\r\n    email VARCHAR(150) UNIQUE,\r\n    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP\r\n);\r\n \r\n \r\nINSERT INTO students (name, age, email)\r\nVALUES\r\n    ('Amit Kumar', 22, 'amit@gmail.com'),\r\n    ('Priya Singh', 21, 'priya@gmail.com'),\r\n    ('Neha Verma', 23, 'neha@gmail.com');",
+    "executedAt": "2026-01-01T18:23:12.418Z",
+    "executionTime": 32,
+    "rowCount": 0,
+    "success": true,
+    "id": "history_1767291792419_d9d1842uz"
+  },
+  {
+    "connectionId": "conn_1767291768745_xpwct3mjm",
+    "connectionName": "My Postgres Database",
+    "query": "select * from students",
+    "executedAt": "2026-01-01T18:23:25.885Z",
+    "executionTime": 14,
+    "rowCount": 3,
+    "success": true,
+    "id": "history_1767291805885_c3v7x02i7"
+  },
+  {
+    "connectionId": "conn_1767291768745_xpwct3mjm",
+    "connectionName": "My Postgres Database",
+    "query": "select * from students",
+    "executedAt": "2026-01-01T18:23:38.665Z",
+    "executionTime": 27,
+    "rowCount": 3,
+    "success": true,
+    "id": "history_1767291818670_xbreaaibi"
+  },
+  {
+    "connectionId": "conn_1767291768745_xpwct3mjm",
+    "connectionName": "My Postgres Database",
+    "query": "select * from students",
+    "executedAt": "2026-01-01T18:23:53.006Z",
+    "executionTime": 3,
+    "rowCount": 3,
+    "success": true,
+    "id": "history_1767291833006_qmwa071dd"
+  },
+  {
+    "connectionId": "conn_1767291768745_xpwct3mjm",
+    "connectionName": "My Postgres Database",
+    "query": "SELECT * FROM public.students;",
+    "executedAt": "2026-01-01T18:25:12.752Z",
+    "executionTime": 5,
+    "rowCount": 3,
+    "success": true,
+    "id": "history_1767291912753_ztyv2un4o"
+  },
+  {
+    "connectionId": "conn_1767291768745_xpwct3mjm",
+    "connectionName": "My Postgres Database",
+    "query": "SELECT * FROM students;",
+    "executedAt": "2026-01-01T18:29:47.315Z",
+    "executionTime": 7,
+    "rowCount": 3,
+    "success": true,
+    "id": "history_1767292187316_29ic6cai8"
+  },
+  {
+    "connectionId": "conn_1767291768745_xpwct3mjm",
+    "connectionName": "My Postgres Database",
+    "query": "SELECT * FROM information_schema.tables LIMIT 10;",
+    "executedAt": "2026-01-01T18:30:48.435Z",
+    "executionTime": 13,
+    "rowCount": 10,
+    "success": true,
+    "id": "history_1767292248435_6wtctn0q9"
+  },
+  {
+    "connectionId": "conn_1767291768745_xpwct3mjm",
+    "connectionName": "My Postgres Database",
+    "query": "SELECT * FROM public.students;",
+    "executedAt": "2026-01-01T18:31:29.358Z",
+    "executionTime": 9,
+    "rowCount": 3,
+    "success": true,
+    "id": "history_1767292289358_xxc6rfzix"
+  },
+  {
+    "connectionId": "conn_1767291768745_xpwct3mjm",
+    "connectionName": "My Postgres Database",
+    "query": "SELECT\r\n    *\r\nFROM\r\n    information_schema.tables\r\nLIMIT\r\n    10;",
+    "executedAt": "2026-01-02T05:31:04.322Z",
+    "executionTime": 44,
+    "rowCount": 10,
+    "success": true,
+    "id": "history_1767331864324_9rr5nd5it"
+  }
+]

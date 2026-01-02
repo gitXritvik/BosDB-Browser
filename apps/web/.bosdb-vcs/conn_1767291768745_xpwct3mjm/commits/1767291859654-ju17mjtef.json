@@ -1,0 +1,25 @@
+{
+  "id": "1767291859654-ju17mjtef",
+  "message": "UPDATE table_name",
+  "author": {
+    "name": "Ritvik Sakhuja",
+    "email": "ritvik@bosdb.com",
+    "userId": "RitvikTestUser",
+    "timestamp": "2026-01-01T18:24:19.652Z"
+  },
+  "timestamp": "2026-01-01T18:24:19.654Z",
+  "parentIds": [],
+  "treeId": "1767291859654-ju17mjtef",
+  "changes": [
+    {
+      "type": "DATA",
+      "operation": "UPDATE",
+      "target": "table_name",
+      "description": "Direct edit of 1 rows",
+      "query": "UPDATE ... (batch direct edit)",
+      "timestamp": "2026-01-01T18:23:38.694Z",
+      "id": "change-1767291818694-scuem7954"
+    }
+  ],
+  "branchName": "main"
+}

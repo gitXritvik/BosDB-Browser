@@ -2,6 +2,7 @@ import Docker from 'dockerode';
 import * as fs from 'fs';
 import * as path from 'path';
 import { DatabaseType } from '@/constants/database-types';
+import * as net from 'net';
 
 const docker = new Docker();
 
@@ -86,13 +87,47 @@ export async function checkDockerAvailable(): Promise<boolean> {
 }
 
 /**
+ * Check if a port is available on the system
+ */
+function checkPortAvailable(port: number): Promise<boolean> {
+    return new Promise((resolve) => {
+        const server = net.createServer();
+
+        server.once('error', (err: NodeJS.ErrnoException) => {
+            if (err.code === 'EADDRINUSE') {
+                resolve(false);
+            } else {
+                // Determine other errors as available or not? 
+                // Any error binding usually means not available or permission issue.
+                // Safest is to say not available.
+                resolve(false);
+            }
+        });
+
+        server.once('listening', () => {
+            server.close(() => {
+                resolve(true);
+            });
+        });
+
+        server.listen(port);
+    });
+}
+
+/**
  * Find an available port starting from the default port
  */
 async function findAvailablePort(startPort: number): Promise<number> {
     const usedPorts = await getUsedPorts();
     let port = startPort;
-    while (usedPorts.has(port)) {
+
+    // Check both internal records AND system availability
+    while (usedPorts.has(port) || !(await checkPortAvailable(port))) {
         port++;
+        // Safety break to prevent infinite loops
+        if (port > 65535) {
+            throw new Error('No available ports found');
+        }
     }
     return port;
 }

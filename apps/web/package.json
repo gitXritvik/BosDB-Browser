@@ -23,14 +23,14 @@
         "jwt-decode": "^4.0.0",
         "lucide-react": "^0.294.0",
         "mongoose": "^9.0.2",
-        "next": "14.2.14",
+        "next": "^14.2.23",
         "next-themes": "^0.2.1",
         "papaparse": "^5.5.3",
         "react": "^18.3.1",
         "react-dom": "^18.3.1",
         "sql-formatter": "^15.6.12",
         "winston": "^3.19.0",
-        "xlsx": "^0.18.5"
+        "exceljs": "^4.4.0"
     },
     "devDependencies": {
         "@types/bcrypt": "^6.0.0",

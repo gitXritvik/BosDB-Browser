@@ -4,7 +4,7 @@
  */
 
 import Papa from 'papaparse';
-import * as XLSX from 'xlsx';
+import ExcelJS from 'exceljs';
 
 export interface ExportOptions {
     filename?: string;
@@ -56,36 +56,37 @@ export function exportToJSON(data: any[], columns: string[], options: ExportOpti
 /**
  * Export data to Excel format
  */
-export function exportToExcel(data: any[], columns: string[], options: ExportOptions = {}): void {
+/**
+ * Export data to Excel format
+ */
+export async function exportToExcel(data: any[], columns: string[], options: ExportOptions = {}): Promise<void> {
     const { filename = 'export', includeHeaders = true } = options;
 
-    // Prepare data
-    const rows = data.map(row => {
-        const arr: any[] = [];
-        columns.forEach(col => {
-            arr.push(row[col]);
-        });
-        return arr;
-    });
+    const workbook = new ExcelJS.Workbook();
+    const worksheet = workbook.addWorksheet('Data');
 
     // Add headers if requested
     if (includeHeaders) {
-        rows.unshift(columns);
+        worksheet.addRow(columns);
     }
 
-    // Create workbook
-    const ws = XLSX.utils.aoa_to_sheet(rows);
-    const wb = XLSX.utils.book_new();
-    XLSX.utils.book_append_sheet(wb, ws, 'Data');
+    // Add data
+    data.forEach(row => {
+        const rowData: any[] = [];
+        columns.forEach(col => {
+            rowData.push(row[col]);
+        });
+        worksheet.addRow(rowData);
+    });
 
-    // Download
-    XLSX.writeFile(wb, `${filename}.xlsx`);
+    const buffer = await workbook.xlsx.writeBuffer();
+    downloadFile(buffer, `${filename}.xlsx`, 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet');
 }
 
 /**
  * Helper to trigger file download
  */
-function downloadFile(content: string, filename: string, mimeType: string): void {
+function downloadFile(content: any, filename: string, mimeType: string): void {
     const blob = new Blob([content], { type: mimeType });
     const url = URL.createObjectURL(blob);
     const link = document.createElement('a');

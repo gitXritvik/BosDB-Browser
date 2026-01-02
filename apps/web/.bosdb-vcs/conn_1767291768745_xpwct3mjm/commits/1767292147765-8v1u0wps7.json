@@ -1,0 +1,27 @@
+{
+  "id": "1767292147765-8v1u0wps7",
+  "message": "Revert: Revert: UPDATE table_name (17672918) (17672918)",
+  "author": {
+    "name": "Ritvik Sakhuja",
+    "email": "ritvik@bosdb.com",
+    "userId": "RitvikTestUser",
+    "timestamp": "2026-01-01T18:29:07.761Z"
+  },
+  "timestamp": "2026-01-01T18:29:07.765Z",
+  "parentIds": [
+    "1767291873789-15u6lymld"
+  ],
+  "treeId": "1767292147765-8v1u0wps7",
+  "changes": [
+    {
+      "type": "DATA",
+      "operation": "ROLLBACK",
+      "target": "table_name",
+      "description": "Undone: Undone: Direct edit of 1 rows",
+      "query": "UPDATE ... (batch direct edit)",
+      "timestamp": "2026-01-01T18:23:38.694Z",
+      "id": "change-1767291818694-scuem7954"
+    }
+  ],
+  "branchName": "main"
+}

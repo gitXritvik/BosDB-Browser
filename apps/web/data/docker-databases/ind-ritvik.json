@@ -1,0 +1,30 @@
+[
+  {
+    "id": "postgres_my_postgres_database_1767290960243",
+    "type": "postgres",
+    "name": "My Postgres Database",
+    "port": 5450,
+    "username": "postgres",
+    "password": "My Postgres Database_2yr6wkt3",
+    "database": "my_postgres_database",
+    "status": "running",
+    "autoStart": true,
+    "createdAt": "2026-01-01T18:09:22.737Z",
+    "organizationId": "ind-ritvik",
+    "containerId": "0296d7edda53fd55520b31963d611a29119352d822f1f2a0efd6b95fa595f641"
+  },
+  {
+    "id": "postgres_my_postgres_database_1767291733250",
+    "type": "postgres",
+    "name": "My Postgres Database",
+    "port": 5451,
+    "username": "postgres",
+    "password": "My Postgres Database_1byoqusl",
+    "database": "my_postgres_database",
+    "status": "running",
+    "autoStart": true,
+    "createdAt": "2026-01-01T18:22:43.351Z",
+    "organizationId": "ind-ritvik",
+    "containerId": "4880559d62e96bcdff2c7484eb71b2fe665c3acb02312d60a936f54d56a4b0db"
+  }
+]

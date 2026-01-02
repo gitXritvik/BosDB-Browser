@@ -1,0 +1,28 @@
+{
+  "conn_1767290966104_w8uzr7cdh": {
+    "id": "conn_1767290966104_w8uzr7cdh",
+    "name": "My Postgres Database",
+    "type": "postgres",
+    "host": "localhost",
+    "port": 5450,
+    "database": "my_postgres_database",
+    "credentials": "J0ayHzRryxNqTL40fV/0nh+qMKraCPu8GSGUzCXm9WjK1P2B6YpXcUeYL3LffuxxBWg/44ErY3fv2YltDgr60HHqd/UlVPSFJntRPs8bYnIwC6iOAMyn61sQmHhcTyhaHQQ=",
+    "readOnly": false,
+    "userEmail": "ritvik@bosdb.com",
+    "organizationId": "ind-ritvik",
+    "createdAt": "2026-01-01T18:09:26.109Z"
+  },
+  "conn_1767291768745_xpwct3mjm": {
+    "id": "conn_1767291768745_xpwct3mjm",
+    "name": "My Postgres Database",
+    "type": "postgres",
+    "host": "localhost",
+    "port": 5451,
+    "database": "my_postgres_database",
+    "credentials": "u9OCPv/Wx0vDlkSQj2c8z3JHnzNIu1ylkNW8ImCI4aYLmPJY/bzAc8z2INJ1fV5Hrbmso8Nv0BQ29AkCvpOicA0ODyVEFqOUdCT7eOIIrTDvYJp/tE1vTW5sMXmOq26WYqc=",
+    "readOnly": false,
+    "userEmail": "ritvik@bosdb.com",
+    "organizationId": "ind-ritvik",
+    "createdAt": "2026-01-01T18:22:48.745Z"
+  }
+}
